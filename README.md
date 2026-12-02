@@ -1,7 +1,5 @@
-# Mac Space Cleaner downloads
+# Mac Space Cleaner
 
-Download the Developer ID signed and notarized Mac Space Cleaner app from [GitHub Releases](https://github.com/VDSnuff/mac-space-cleaner-releases/releases). Each release lists its macOS requirements and includes a SHA-256 checksum for the app ZIP.
+Mac Space Cleaner is a macOS utility for reviewing disk use, cleaning eligible files and scheduling cleanup. Access the [support guide](mac-space-cleaner/support.md) and [App Store privacy policy](mac-space-cleaner/privacy.md).
 
-## Folder Cairn
-
-Folder Cairn is the read-only storage inspector for macOS. [Privacy policy](folder-cairn/privacy.md) · [Support](folder-cairn/support.md)
+Previously published Developer ID builds and their checksums are available in [GitHub Releases](https://github.com/VDSnuff/mac-space-cleaner-releases/releases).
