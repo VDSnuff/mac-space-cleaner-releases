@@ -12,6 +12,14 @@ Mac Space Cleaner helps you review storage and reclaim disk space. Available act
 
 To change how long snapshots are kept, open **Settings → General → Local history**. The default is 30 days, with 7 and 90 days also available.
 
+## Clean a selected cache
+
+Builds with **SwiftPM manifest cache** can reclaim space used by Swift Package Manager’s cached package descriptions. SwiftPM can rebuild the entries when it next evaluates those packages.
+
+1. Choose **Choose Cache Folder…** and select the `manifests` folder at `~/Library/Caches/org.swift.swiftpm/manifests`. The app checks whether the selected database is recognized and idle.
+2. Choose **Clean Selected Cache**, review the estimate, and confirm. Cleanup History shows the result and the measured change in free space. If SwiftPM is busy, wait until the build finishes and choose **Check Again**.
+3. For unattended cleanup, turn on **Automatically clean this cache daily**. The app uses the saved permission while its menu-bar process is running. Switch the option off to stop future runs. Choose **Forget Selection** to clear the saved folder permission.
+
 ## Remove saved data
 
 ### Remove snapshots and keep your settings
